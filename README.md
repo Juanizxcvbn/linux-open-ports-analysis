@@ -44,7 +44,9 @@ antes de poder levantar un servicio web esperado (Apache).
 sudo ss -tulnp | grep -E ':80|:443'
 ​```
 
-### Captura del hallazgo
+### Captura del hallazgo 
+<img width="635" height="162" alt="image" src="https://github.com/user-attachments/assets/82624f8f-e803-4444-b859-9144b545d180" />
+
 
 <!-- Pegá acá tu captura -->
 ![Puerto 80 ocupado](RUTA_DE_TU_IMAGEN.png)
